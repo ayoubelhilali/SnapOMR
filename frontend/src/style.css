@@ -1,0 +1,34 @@
+@import 'tailwindcss';
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Professional Light Theme Palette */
+  --primary: #4f46e5;       /* Indigo 600 */
+  --primary-hover: #4338ca; /* Indigo 700 */
+  
+  --bg-app: #f1f5f9;        /* Slate 100 - Main Background */
+  --surface: #ffffff;       /* Pure White - Cards */
+  --surface-hover: #f8fafc; /* Slate 50 */
+  
+  --text-main: #0f172a;     /* Slate 900 - Headings */
+  --text-body: #334155;     /* Slate 700 - Body */
+  --text-muted: #64748b;    /* Slate 500 - Secondary */
+  
+  --border: #e2e8f0;        /* Slate 200 */
+  --ring: rgba(79, 70, 229, 0.15); /* Focus rings */
+}
+
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-app);
+  color: var(--text-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Global Utility for Text Gradients */
+.text-gradient {
+  background: linear-gradient(135deg, #4f46e5 0%, #8b5cf6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
